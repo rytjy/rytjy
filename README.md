@@ -9,11 +9,12 @@ label, and an explicit "unverified" tag where I could not prove it.
 ## Start here
 
 **I check whether code does what it claims** - backtests and Solidity - and publish the evidence.
-Three entries, all runnable:
+Four entries, all runnable:
 
 - **[12 case studies](https://rytjy.github.io/backtest-audit-kit/)** - each case has its own page with the numbers and a repro.
 - **[The audit kit](https://github.com/rytjy/backtest-audit-kit)** - four dependency-free checkers, 41 tests, MIT.
 - **[A runnable PoC](https://github.com/rytjy/layeredge-staking-gasbomb-poc)** - unbounded array to 30M gas, `forge test -mt gasBomb`.
+- **[Three stories](https://rytjy.github.io/backtest-audit-kit/stories/)** - a protocol defect (reported, fixed next day), a merged covariance PR, and an independent PnL reconciliation tool. Each states its scope, evidence and limits.
 ## Standards
 
 1. Every claim carries a `file:line` that I re-read. No "somewhere around here".
